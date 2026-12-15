@@ -1,0 +1,178 @@
+" ""Country"""," ""WaterPollution""",Continent
+" ""Niger""",100.0,Africa
+" ""Central African Republic""",100.0,Africa
+" ""Benin""",100.0,Africa
+" ""Sierra Leone""",100.0,Africa
+" ""Federated States of Micronesia""",100.0,Unknown
+" ""Guinea""",93.75,Africa
+" ""Maldives""",93.75,Asia
+" ""Marshall Islands""",91.66666666666669,Oceania
+" ""Lebanon""",90.76344936708861,Asia
+" ""Gabon""",87.5,Africa
+" ""Burundi""",87.5,Africa
+" ""Laos""",85.55555555555556,Asia
+" ""Yemen""",85.41666666666667,Asia
+" ""Solomon Islands""",84.72222222222221,Oceania
+" ""Angola""",81.25,Africa
+" ""Republic of the Congo""",81.25,Africa
+" ""Zambia""",80.76923076923077,Africa
+" ""Lesotho""",80.0,Africa
+" ""Mozambique""",79.6875,Africa
+" ""Cote d'Ivoire""",79.41176470588236,Unknown
+" ""Fiji""",78.97321428571428,Oceania
+" ""Venezuela""",78.5496368038741,Americas
+" ""Madagascar""",77.45098039215686,Africa
+" ""El Salvador""",76.5625,Americas
+" ""Honduras""",76.26373626373626,Americas
+" ""Moldova""",75.0,Europe
+" ""South Sudan""",75.0,Africa
+" ""Togo""",75.0,Africa
+" ""Cuba""",75.0,Americas
+" ""Bolivia""",74.57386363636364,Americas
+" ""Brunei""",74.43181818181819,Asia
+" ""Zimbabwe""",74.10714285714286,Africa
+" ""Iraq""",72.53787878787878,Asia
+" ""Cameroon""",72.13203463203463,Africa
+" ""Mauritius""",71.72619047619048,Africa
+" ""Nigeria""",71.30332902391726,Africa
+" ""Belize""",70.48611111111111,Americas
+" ""Vanuatu""",70.0,Oceania
+" ""Kazakhstan""",69.64777646595827,Asia
+" ""Papua New Guinea""",69.23076923076923,Oceania
+" ""Ghana""",69.15204678362572,Africa
+" ""Azerbaijan""",69.0217391304348,Asia
+" ""Timor-Leste""",68.75,Asia
+" ""Liberia""",68.75,Africa
+" ""Haiti""",68.75,Americas
+" ""Pakistan""",67.88986877685709,Asia
+" ""Cambodia""",67.03282828282828,Asia
+" ""Nicaragua""",67.0,Americas
+" ""Guatemala""",66.03422619047619,Americas
+" ""Philippines""",65.7721636916628,Asia
+" ""Syria""",65.5952380952381,Asia
+" ""Vietnam""",65.52691763447577,Asia
+" ""Guyana""",65.27777777777777,Americas
+" ""Ethiopia""",64.84848484848486,Africa
+" ""Libya""",64.55026455026454,Africa
+" ""Dominican Republic""",63.76066936208446,Americas
+" ""Egypt""",63.0091841029341,Africa
+" ""Ecuador""",62.595525389643036,Americas
+" ""Mali""",62.5,Africa
+" ""The Gambia""",62.5,Unknown
+" ""India""",62.491711724030836,Asia
+" ""Bahrain""",62.46639784946237,Asia
+" ""Malta""",61.95488721804511,Europe
+" ""Trinidad and Tobago""",61.354166666666664,Americas
+" ""Malaysia""",61.137062322833074,Asia
+" ""Tajikistan""",61.11111111111112,Asia
+" ""Nepal""",60.83413519644484,Asia
+" ""Peru""",60.572916666666664,Americas
+" ""Taiwan""",60.18035205535205,Asia
+" ""Bangladesh""",59.124719141842434,Asia
+" ""Sri Lanka""",59.09106731475152,Asia
+" ""Tunisia""",58.56481481481482,Africa
+" ""Jordan""",57.96370967741936,Asia
+" ""Albania""",57.83420138888889,Europe
+" ""Russia""",57.08954975806433,Europe
+" ""Tanzania""",57.0,Africa
+" ""Kuwait""",56.896551724137936,Asia
+" ""South Africa""",56.744203859520766,Africa
+" ""Botswana""",56.25,Africa
+" ""Oman""",55.92948717948718,Asia
+" ""Mongolia""",55.434782608695656,Asia
+" ""Ukraine""",55.03834671325286,Europe
+" ""Bhutan""",55.0,Asia
+" ""People's Republic of China""",54.61748833523524,Unknown
+" ""Georgia""",54.60597826086956,Asia
+" ""Suriname""",54.54545454545454,Americas
+" ""Thailand""",54.36089124839125,Asia
+" ""Argentina""",54.276152351436444,Americas
+" ""Namibia""",54.22705314009662,Africa
+" ""Djibouti""",54.16666666666666,Africa
+" ""Colombia""",53.53458612063246,Americas
+" ""Senegal""",53.5,Africa
+" ""Afghanistan""",53.44065656565656,Asia
+" ""Equatorial Guinea""",53.333333333333336,Africa
+" ""Jamaica""",53.04456906729634,Americas
+" ""Uganda""",53.030303030303024,Africa
+" ""Grenada""",52.77777777777778,Americas
+" ""Brazil""",52.74759472113165,Americas
+" ""Monaco""",52.55681818181819,Europe
+" ""Eswatini""",52.083333333333336,Africa
+" ""Myanmar""",51.04945054945055,Asia
+" ""Algeria""",50.62304333498105,Africa
+" ""Serbia""",50.43774071907064,Europe
+" ""North Macedonia""",50.376854859641014,Europe
+" ""Rwanda""",50.0,Africa
+" ""San Marino""",50.0,Europe
+" ""Mexico""",49.550056477974096,Americas
+" ""Kenya""",49.30555555555555,Africa
+" ""Morocco""",49.273226773226774,Africa
+" ""Uzbekistan""",49.16666666666666,Asia
+" ""Belgium""",48.907793552203486,Europe
+" ""Kyrgyzstan""",48.655913978494624,Asia
+" ""South Korea""",48.52619427659332,Asia
+" ""Chile""",48.01879503135133,Americas
+" ""Saudi Arabia""",47.937889995664094,Asia
+" ""Iran""",47.777382413237305,Asia
+" ""Malawi""",47.5,Africa
+" ""Barbados""",46.666666666666664,Americas
+" ""Italy""",45.837283365141346,Europe
+" ""Bosnia and Herzegovina""",45.74810606060606,Europe
+" ""Luxembourg""",45.73863636363636,Europe
+" ""Israel""",45.4009119905859,Asia
+" ""Armenia""",45.0,Asia
+" ""The Bahamas""",44.75308641975308,Unknown
+" ""Panama""",44.30224867724868,Americas
+" ""Lithuania""",44.25032679738562,Europe
+" ""Turkey""",44.17993390873203,Asia
+" ""Poland""",43.86023173345514,Europe
+" ""Romania""",43.620133640884994,Europe
+" ""Bulgaria""",42.77574338755796,Europe
+" ""Belarus""",42.495535714285715,Europe
+" ""Czech Republic""",41.425413030378834,Unknown
+" ""Sudan""",41.40625,Africa
+" ""United Arab Emirates""",41.14073385764562,Asia
+" ""United States of America""",40.052396517113145,Unknown
+" ""Samoa""",40.0,Oceania
+" ""New Zealand""",39.90918564194426,Oceania
+" ""Cyprus""",39.12037037037037,Europe
+" ""Austria""",37.73380081237871,Europe
+" ""Portugal""",37.52922010270168,Europe
+" ""Mauritania""",37.5,Africa
+" ""Spain""",36.747945476589855,Europe
+" ""Montenegro""",36.72839506172839,Europe
+" ""Slovakia""",36.02693883523559,Europe
+" ""Costa Rica""",35.807291666666664,Americas
+" ""Qatar""",35.58467741935483,Asia
+" ""Iceland""",35.29040404040404,Europe
+" ""France""",34.768501002616894,Europe
+" ""Ireland""",34.47985645281505,Europe
+" ""Japan""",33.92538425626661,Asia
+" ""Greece""",33.77984031683302,Europe
+" ""Paraguay""",33.5,Americas
+" ""Germany""",33.49547387636036,Europe
+" ""Saint Lucia""",33.333333333333336,Americas
+" ""Canada""",32.55167426605191,Americas
+" ""Australia""",31.981841465512417,Oceania
+" ""Hungary""",31.924382716049383,Europe
+" ""Indonesia""",30.449822299706668,Asia
+" ""Uruguay""",30.014430014430015,Americas
+" ""Somalia""",28.749999999999996,Africa
+" ""Estonia""",28.313349462748167,Europe
+" ""Norway""",26.712641119749446,Europe
+" ""Chad""",26.38888888888889,Africa
+" ""United Kingdom""",25.79113284252846,Europe
+" ""Andorra""",25.0,Europe
+" ""Eritrea""",25.0,Africa
+" ""Seychelles""",25.0,Africa
+" ""Croatia""",24.54434948530152,Europe
+" ""Singapore""",24.204946996466436,Asia
+" ""Slovenia""",22.61398689030268,Europe
+" ""Switzerland""",22.089956888685702,Europe
+" ""Latvia""",21.13181504485852,Europe
+" ""Finland""",19.231145327736236,Europe
+" ""Sweden""",18.842412019632416,Europe
+" ""Turkmenistan""",18.055555555555554,Asia
+" ""Palau""",0.0,Oceania
+" ""Liechtenstein""",0.0,Europe
